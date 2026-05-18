@@ -1,0 +1,19 @@
+# IoT Security Analyzer - Python Dependencies
+
+# Core dependencies
+python>=3.8
+
+# Network scanning and security
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Optional: Advanced features
+# scapy>=2.5.0  # Für erweiterte Netzwerkanalyse (erfordert Root)
+# cryptography>=41.0.0  # Für Zertifikatsanalyse
+# paramiko>=3.0.0  # Für SSH-Analyse
+# paho-mqtt>=1.6.0  # Für MQTT-Tests
+
+# Development dependencies (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# pylint>=2.17.0

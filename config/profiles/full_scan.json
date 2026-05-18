@@ -1,0 +1,25 @@
+{
+  "_metadata": {
+    "name": "Full Security Audit",
+    "description": "Umfassender Scan aller Bedrohungsarten",
+    "created": "2026-05-18T00:00:00"
+  },
+  "threats": [
+    "network_scan",
+    "mitm",
+    "default_creds",
+    "weak_encryption",
+    "dos"
+  ],
+  "scan_intensity": "deep",
+  "timeout": 900,
+  "parallel_scans": 2,
+  "output_dir": "reports",
+  "report_format": "markdown",
+  "verbose": true,
+  "thresholds": {
+    "port_scan_delay": 0.5,
+    "max_connections": 50,
+    "response_timeout": 10
+  }
+}

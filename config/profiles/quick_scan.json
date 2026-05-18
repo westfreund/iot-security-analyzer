@@ -1,0 +1,17 @@
+{
+  "_metadata": {
+    "name": "Quick Scan",
+    "description": "Schneller Scan der kritischsten Bedrohungen",
+    "created": "2026-05-18T00:00:00"
+  },
+  "threats": [
+    "default_creds",
+    "network_scan",
+    "mitm"
+  ],
+  "scan_intensity": "quick",
+  "timeout": 60,
+  "parallel_scans": 10,
+  "output_dir": "reports",
+  "report_format": "markdown"
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "target": {
+    "ip": null,
+    "mac": null,
+    "hostname": null
+  },
+  "threats": [],
+  "scan_intensity": "standard",
+  "timeout": 300,
+  "parallel_scans": 5,
+  "output_dir": "reports",
+  "report_format": "markdown",
+  "verbose": false,
+  "network": {
+    "interface": "auto",
+    "retry_attempts": 3,
+    "retry_delay": 2
+  },
+  "thresholds": {
+    "port_scan_delay": 0.1,
+    "max_connections": 100,
+    "response_timeout": 5
+  }
+}
